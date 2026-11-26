@@ -130,13 +130,3 @@ Explore the detailed engineering documentation for each phase of the build:
 <!-- TODO: Add 2–3 real troubleshooting moments you experienced while building this lab! Recruiters LOVE seeing how you debugged real issues. Examples below (replace with your own): -->
 - **[Placeholder — Replace with your experience]:** *Example: Resolved an LWAP-to-WLC discovery/association issue by verifying Layer 3 reachability and ensuring the WLC management interface and AP group settings matched the addressing plan.*
 - **[Placeholder — Replace with your experience]:** *Example: Verified switchport security behavior after initially triggering a port shutdown during testing, then documented the recovery procedure (`shutdown` / `no shutdown`).*
-
----
-
-## Author
-
-**<!-- TODO: Your Full Name -->**
-- **Role / Focus:** <!-- e.g., Aspiring Network Administrator / IT Support Specialist / Network Engineering Student -->
-- **Education / Certifications:** <!-- e.g., A.A.S. in Network Systems Management (IST 260 Capstone) | CompTIA Network+ / CCNA (In Progress) -->
-- **LinkedIn:** <!-- https://www.linkedin.com/in/your-profile -->
-- **Email / Portfolio:** <!-- your.email@example.com | https://your-portfolio.com -->
