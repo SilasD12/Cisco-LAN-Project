@@ -23,7 +23,8 @@ Save all screenshots as `.png` files in [`assets/screenshots/`](../assets/screen
 | 9 | `09-http-browser-test.png` | PC-A → Desktop → Web Browser | Successfully loading the internal HTTP server page using its DNS hostname or `172.16.0.3`. |
 | 10 | `10-server-ntp.png` | Server → Services → NTP | NTP service enabled with authentication configured. |
 | 11 | `11-server-tftp.png` | Server → Services → TFTP | File list showing the IOS 15 image and your backed-up router & switch config files. |
-| 12 | `12-wlc-wlan-ap.png` | WLC → **Config** Tab | WLC Config tab showing `TTCWireless`, Wireless LAN `TTC Secure` (WPA2-PSK/AES), and AP Groups / Management (`172.16.0.5`) with the associated LWAP. |
+| 12a | `12a-wlc-wlan.png` | WLC → **Config** → **Wireless LANs** | Wireless LAN `TTC Secure` configured with WPA2-PSK and AES encryption. |
+| 12b | `12b-wlc-ap-groups.png` | WLC → **Config** → **AP Groups** | AP Group showing the LWAP associated with `TTCWireless`. |
 | 13 | `13-wireless-client-dhcp.png` | Wireless Laptop / Tablet / Smartphone | Wireless tab showing association to `TTC Secure` + IP Config showing DHCP address in `172.16.0.101+` range. |
 | 14 | `14-wired-wan-ping.png` | PC-A → Command Prompt | `ipconfig`, `ping 209.165.200.2`, and `ping 8.8.8.8` (0% loss). |
 | 15 | `15-wireless-wan-ping.png` | Wireless Laptop → Command Prompt | `ipconfig`, `ping 209.165.200.2`, and `ping 8.8.8.8` (0% loss). |

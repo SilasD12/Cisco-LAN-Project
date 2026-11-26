@@ -32,10 +32,14 @@ Three wireless endpoints were joined to `TTC Secure` using WPA2-PSK/AES and veri
 
 ## Verification Screenshots
 
-### 1. WLC Configuration & WLAN Security Profile
-<!-- TODO: Screenshot of WLC -> Config tab in Packet Tracer showing WLAN "TTC Secure" with WPA2-PSK/AES and AP Groups / Management -->
-![WLC Configuration and AP Association](../assets/screenshots/12-wlc-wlan-ap.png)
+### 1. WLC Wireless LAN & Security Profile
+<!-- TODO: Screenshot of WLC -> Config -> Wireless LANs showing "TTC Secure" with WPA2-PSK/AES -->
+![WLC Wireless LAN Configuration](../assets/screenshots/12a-wlc-wlan.png)
 
-### 2. Wireless Client DHCP Lease & Association
+### 2. WLC AP Groups & LWAP Association
+<!-- TODO: Screenshot of WLC -> Config -> AP Groups showing the associated LWAP -->
+![WLC AP Groups Association](../assets/screenshots/12b-wlc-ap-groups.png)
+
+### 3. Wireless Client DHCP Lease & Association
 <!-- TODO: Screenshot of Laptop/Tablet/Smartphone showing connection to "TTC Secure" and DHCP-assigned IP in 172.16.0.101+ range -->
 ![Wireless Client DHCP Verification](../assets/screenshots/13-wireless-client-dhcp.png)
