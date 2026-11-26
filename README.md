@@ -3,7 +3,7 @@
 ![Cisco Packet Tracer](https://img.shields.io/badge/Cisco-Packet%20Tracer%208.2+-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
 ![Networking](https://img.shields.io/badge/Focus-Enterprise%20LAN%20%26%20Security-2E8B57?style=flat-square)
 ![IPv4](https://img.shields.io/badge/Protocol-IPv4%20%2F%20SSHv2%20%2F%20WPA2--AES-0A66C2?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Lab%20Complete%20%7C%20Documenting-F59E0B?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Completed-2E8B57?style=flat-square)
 
 > **Executive Summary:** Designed, configured, secured, and verified an end-to-end small business Local Area Network (LAN) with wired and wireless connectivity, centralized network services, device hardening, and automated configuration backup/recovery using Cisco IOS in Packet Tracer.
 
@@ -70,8 +70,7 @@ flowchart TB
     ISP_RTR ===|"Serial S0/0/0<br/>13.13.13.0/30"| R1
 ```
 
-<!-- TODO: Once you capture your Packet Tracer topology screenshot, uncomment the line below -->
-<!-- ![Packet Tracer Network Topology](assets/screenshots/01-topology-overview.png) -->
+![Packet Tracer Network Topology](assets/screenshots/01-topology-overview.png)
 
 ---
 

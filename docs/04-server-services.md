@@ -19,6 +19,20 @@ A dedicated Infrastructure Server (`172.16.0.3/20`, connected to `Fa0/1`) centra
 
 ---
 
+## Configured DNS Records
+
+| Hostname | Record Type | IPv4 Address |
+| :--- | :--- | :--- |
+| `r1.ttc.com` | A Record | `172.16.0.1` |
+| `s1.ttc.com` | A Record | `172.16.0.2` |
+| `server.ttc.com` | A Record | `172.16.0.3` |
+| `www.ttc.com` | A Record | `172.16.0.3` |
+| `printer.ttc.com` | A Record | `172.16.0.4` |
+| `wlc.ttc.com` | A Record | `172.16.0.5` |
+| `lwap.ttc.com` | A Record | `172.16.0.6` |
+
+---
+
 ## Verification Screenshots
 
 ### 1. DHCP Server Pool & Static Exclusions
