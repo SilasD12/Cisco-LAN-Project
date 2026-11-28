@@ -5,7 +5,7 @@
 ![IPv4](https://img.shields.io/badge/Protocol-IPv4%20%2F%20SSHv2%20%2F%20WPA2--AES-0A66C2?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Completed-2E8B57?style=flat-square)
 
-> **Executive Summary:** Designed, configured, secured, and verified an end-to-end small business Local Area Network (LAN) with wired and wireless connectivity, centralized network services, device hardening, and automated configuration backup/recovery using Cisco IOS in Packet Tracer.
+> **Summary:** Designed, configured, secured, and verified an end-to-end small business Local Area Network (LAN) with wired and wireless connectivity, centralized network services, device hardening, and automated configuration backup/recovery using Cisco IOS in Packet Tracer.
 
 ---
 
@@ -125,7 +125,5 @@ Explore the detailed engineering documentation for each phase of the build:
 ---
 
 ## Lessons Learned & Challenges Overcome
-
-<!-- TODO: Add 2–3 real troubleshooting moments you experienced while building this lab! Recruiters LOVE seeing how you debugged real issues. Examples below (replace with your own): -->
-- **[Placeholder — Replace with your experience]:** *Example: Resolved an LWAP-to-WLC discovery/association issue by verifying Layer 3 reachability and ensuring the WLC management interface and AP group settings matched the addressing plan.*
+- *Resolved an LWAP port security issue by changing the port connecting the LWAP to the switch to a trunk port from an access port and removing its mac-address security config. This made it to where after receiving more than one mac-address on the port, it didn't cause it to shutdown.*
 - **[Placeholder — Replace with your experience]:** *Example: Verified switchport security behavior after initially triggering a port shutdown during testing, then documented the recovery procedure (`shutdown` / `no shutdown`).*
